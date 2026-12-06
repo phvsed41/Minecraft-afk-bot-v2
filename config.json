@@ -1,11 +1,11 @@
 {
   "server": {
-    "host": "ip_of_your_smp_server", 
-    "port": 42422,
+    "host": "klemtygod-qpWY.aternos.me", 
+    "port": 60645,
     "version": "1.21.4"
   },
   "bot": {
-    "username": "aurora_assistant",
+    "username": "tuffgod",
     "auth": "offline",
     "password": ""
   },

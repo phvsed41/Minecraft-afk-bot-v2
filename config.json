@@ -19,7 +19,7 @@
     "enabled": true,
     "randomMovement": false,
     "randomLook": true,
-    "jump": true,
+    "jump": false,
     "swimIfInWater": true,
     "minIntervalMs": 4000,
     "maxIntervalMs": 12000

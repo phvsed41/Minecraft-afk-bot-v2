@@ -17,7 +17,7 @@
   },
   "antiAfk": {
     "enabled": true,
-    "randomMovement": true,
+    "randomMovement": false,
     "randomLook": true,
     "jump": true,
     "swimIfInWater": true,
